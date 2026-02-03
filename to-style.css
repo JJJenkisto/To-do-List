@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Macondo&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  */
+body {
+    font-family: "Knewave", system-ui;
+    font-weight: 100;
+    font-style: normal;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(bg.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.empty-image {
+    width: 120px;
+    margin-left: auto;
+    display: block;
+}
+
+/*  */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    color: #796351;
+    border-radius: 20px;
+    box-shadow: 0 0 100px rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(255,255,255,0.20);
+    backdrop-filter: blur(10px);
+}
+
+.input-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px 17px;
+    font-size: 1.1rem;
+    border: none;
+    outline: none;
+    border-radius: 22px;
+    background: rgba(212, 17, 105, 0.158);
+    color: #000000;  
+}
+
+.input-area input::placeholder {
+    color: #3a3838;
+}
+
+.input-area button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    padding: 8px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.1rem;
+    background: rgba(131, 52, 4, 0.5);
+    border: 2px solid rgba(90, 42, 10, 0.158);
+    cursor: pointer;
+    transition: all 0.2 ease;
+}
+
+.input-area button:hover {
+    transform: scale(1.1s);
+    background: #5f2f02;
+}
+
+.todo-container {
+    /* width: 100%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#task-list {
+    width: 100%;
+}
+
+#task-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(255, 194, 209, 0.5);
+    margin-bottom: 10px;
+    padding: 8px 10px;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    position: relative;
+    transition: box-shadow 0.2s ease;
+}
+
+/* Hovering effect. Obviously. */
+#task-list li:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#task-list li .checkbox {
+    min-width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255,255,255,0.20);
+    border-radius: 50%;
+    appearance: none;
+    cursor: pointer;
+    transition: all 0.2 ease;
+}
+
+#task-list li .checkbox:checked {
+    background: #e0824f;
+    transform: scale(1.1);
+}
+/* Check marker */
+/* #task-list li .checkbox:checked::before {
+    content: '\2713';
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+ */
+
+#task-list li span {
+    flex: 1;
+    margin-left: 10px;
+    word-wrap: break-word;
+}
+
+.task-button {
+    display: flex;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.task-button button {
+    background: rgba(255, 194, 209, 0.5);
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    color: #000;
+    font-size: 0,8rem;
+    cursor: pointer;
+    transition: all 0.2 ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-button button:hover {
+    transform: scale(1.2);
+}
+
+.task-button .edit-btn {
+    background: #98c6ed;
+}
+
+.task-button .delete-btn {
+    background: #e87070;
+}
+
